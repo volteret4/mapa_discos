@@ -68,7 +68,7 @@ pip install -r requirements.txt && MUSICA_LOCAL_DB=datos/musica_local.sqlite POR
 
 Cualquier herramienta que rellene esas tablas sirve.
 
-Es un módulo de [REPEAT-ONE](https://volteret4.github.io/repeat-one-web/) (puerto 8779), y funciona igual por separado. Hay una [demo con datos reales](https://volteret4.github.io/repeat-one-web/demo/mapa/).
+Es un módulo de [tumtumpa](https://volteret4.github.io/tumtumpa-web/) (puerto 8779), y funciona igual por separado. Hay una [demo con datos reales](https://volteret4.github.io/tumtumpa-web/demo/mapa/).
 
 ## Integración con music-fuzzy
 

@@ -32,7 +32,7 @@
   dibujado) para que el mapa no se reordene entero al desplegar; el botón
   "Reordenar" lanza `cose` si se enmaraña.
 - `static/theme-palettes.css` / `static/theme-picker.js` — tema compartido
-  con el resto de módulos de REPEAT-ONE; mantenerlos idénticos a los suyos.
+  con el resto de módulos de tumtumpa; mantenerlos idénticos a los suyos.
 - `herramientas/crear_musica_local.py` — crea las tres tablas desde una carpeta
   de música (+ MusicBrainz) para quien no tenga music-fuzzy.
 
