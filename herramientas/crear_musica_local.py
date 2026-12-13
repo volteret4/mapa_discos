@@ -25,10 +25,11 @@ import time
 
 import mutagen
 import requests
+MB_WS = os.environ.get("MB_BASE_URL", "http://127.0.0.1:8800/ws/2")  # mb_proxy (~/gits/pollo/mb_proxy)
 
 DISC_DIR = re.compile(r"^(cd|dis[ck]|disco)\W*\d+", re.I)
 AUDIO = (".flac", ".mp3", ".m4a", ".ogg", ".opus", ".wv", ".ape", ".aiff", ".aif", ".dsf")
-MB = "https://musicbrainz.org/ws/2"
+MB = MB_WS
 UA = {"User-Agent": "mapa_discos-crear_musica_local/1.0 ( https://github.com/volteret4/mapa_discos )"}
 
 SCHEMA = """
