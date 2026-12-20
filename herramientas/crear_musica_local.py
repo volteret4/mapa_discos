@@ -114,7 +114,7 @@ def save_local(con, albums):
 
 def mb_get(path, **params):
     time.sleep(1.1)
-    r = requests.get(f"{MB}/{path}", params={**params, "fmt": "json"}, headers=UA, timeout=30)
+    r = requests.get(f"{MB}/{path}", params={**params, "fmt": "json"}, headers=UA, timeout=600)
     r.raise_for_status()
     return r.json()
 
