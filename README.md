@@ -3,6 +3,8 @@
 Mapa conceptual de discografías sobre `musica_local.sqlite` (la base de
 music-fuzzy). Buscas un artista o un disco y aparece como un grafo:
 
+**[Instalación](#instalación)** · **[Uso](#uso)** · [Documentación](https://volteret4.github.io/docs/proyectos/mapa_discos/)
+
 ```
            [Géneros] ──▶ Art Rock ──▶ PJ Harvey ──▶ sus álbumes…
                ▲
@@ -69,6 +71,10 @@ pip install -r requirements.txt && MUSICA_LOCAL_DB=datos/musica_local.sqlite POR
 Cualquier herramienta que rellene esas tablas sirve.
 
 Es un módulo de [tumtumpa](https://volteret4.github.io/tumtumpa-web/) (puerto 8779), y funciona igual por separado. Hay una [demo con datos reales](https://volteret4.github.io/tumtumpa-web/demo/mapa/).
+
+## Uso
+
+Busca un artista o un disco y pulsa los nodos para desplegar sus álbumes, sus EP o sus géneros. Los discos con borde verde los tienes; los apagados te faltan. Puedes probarlo en la [demo](https://volteret4.github.io/tumtumpa-web/demo/mapa/).
 
 ## Integración con music-fuzzy
 
